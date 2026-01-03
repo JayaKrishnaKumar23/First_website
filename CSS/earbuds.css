@@ -1,0 +1,24 @@
+.earbuds_parent{
+    display: flex;
+    width: 150vh;
+    height: 100vh;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    
+}
+.earbuds_common{
+    width: 250px;
+    height: 205px;
+    border: 2px solid gray;
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+
+
+}
+.earbuds_common img{
+    width: 200px;
+    size: 50px;
+
+}
